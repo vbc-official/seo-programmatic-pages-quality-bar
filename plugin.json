@@ -1,0 +1,17 @@
+{
+  "name": "seo-programmatic-pages-quality-bar",
+  "displayName": "High-Value Programmatic SEO Pages Without Thin-Content Penalties (Xây dựng trang Programmatic SEO giá trị cao tránh phạt nội dung mỏng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/seo-programmatic-pages-quality-bar",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Value Programmatic SEO Pages Without Thin-Content Penalties | Xây dựng trang Programmatic SEO giá trị cao tránh phạt nội dung mỏng - Thiết kế mẫu trang Programmatic SEO dễ mở rộng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply seo-programmatic-pages-quality-bar (Xây dựng trang Programmatic SEO giá trị cao tránh phạt nội dung mỏng) to my current task",
+    "Validate inputs and checklist for seo-programmatic-pages-quality-bar"
+  ]
+}
